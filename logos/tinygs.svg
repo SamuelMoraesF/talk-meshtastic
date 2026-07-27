@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   inkscape:export-ydpi="70.07"
+   inkscape:export-xdpi="70.07"
+   inkscape:export-filename="/home/oscar/proyectos/tinyGS/tinygs-webapp/src/assets/logo.png"
+   sodipodi:docname="favicon.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   id="svg8"
+   version="1.1"
+   viewBox="0 0 15.557808 16.071261"
+   height="60.741772"
+   width="58.801163"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     fit-margin-bottom="5"
+     fit-margin-right="5"
+     fit-margin-left="5"
+     fit-margin-top="5"
+     units="px"
+     inkscape:document-rotation="0"
+     inkscape:window-maximized="1"
+     inkscape:window-y="0"
+     inkscape:window-x="0"
+     inkscape:window-height="1043"
+     inkscape:window-width="1920"
+     showgrid="false"
+     inkscape:current-layer="layer1"
+     inkscape:document-units="mm"
+     inkscape:cy="34.092648"
+     inkscape:cx="48.992398"
+     inkscape:zoom="3.959798"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     inkscape:showpageshadow="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(0.59314316,-272.54984)"
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Capa 1">
+    <g
+       id="g4265">
+      <path
+         inkscape:connector-curvature="0"
+         d="m 10.665759,280.52156 -3.6720607,-3.67206 3.5471177,-0.53853 c 0.388259,-0.0589 0.722422,0.27524 0.663472,0.66347 z"
+         id="path865"
+         style="fill:#0067dd;fill-opacity:1;stroke-width:0.0313062" />
+      <path
+         inkscape:connector-curvature="0"
+         d="m 1.635423,273.60818 c 0.115739,-0.13277 0.2775921,-0.20002 0.4397895,-0.20002 0.1486731,0 0.2976593,0.0564 0.411833,0.17062 l 3.4336015,3.43363 4.582195,4.58217 3.946334,3.94636 c 0.238741,0.23877 0.225123,0.62976 -0.0294,0.85163 -1.592045,1.38792 -3.673688,2.22853 -5.9516526,2.22853 -1.2377846,0 -2.4180909,-0.2492 -3.4936154,-0.69992 -1.8704516,-0.78384 -3.4237087,-2.17744 -4.41007311,-3.9313 -0.73694795,-1.31036 -1.15757805,-2.82169 -1.15757805,-4.43005 3.13e-5,-2.27796 0.84063408,-4.35961 2.22856316,-5.95165 z"
+         id="path869"
+         style="fill:#0067dd;fill-opacity:1;stroke-width:0.0313062" />
+      <path
+         inkscape:connector-curvature="0"
+         d="m 10.661376,275.28766 c -0.418125,0 -0.8112374,0.16282 -1.1069245,0.45848 -0.1706501,0.17062 -0.4473343,0.17062 -0.6179844,-3e-5 -0.1706501,-0.17065 -0.1706188,-0.44734 3.13e-5,-0.61799 0.4607647,-0.4607 1.0733326,-0.71443 1.7248776,-0.71443 1.345134,0 2.439473,1.09437 2.439473,2.43947 0,0.65164 -0.253768,1.26427 -0.714533,1.725 -0.08531,0.0853 -0.197135,0.12798 -0.30896,0.12798 -0.111826,0 -0.223683,-0.0427 -0.308993,-0.12801 -0.17065,-0.17065 -0.17065,-0.44733 3.2e-5,-0.61795 0.295718,-0.29569 0.458542,-0.68883 0.458542,-1.10702 -3.2e-5,-0.86321 -0.702324,-1.5655 -1.565561,-1.5655 z"
+         id="path871"
+         style="fill:#0067dd;fill-opacity:1;stroke-width:0.0313062" />
+      <path
+         inkscape:connector-curvature="0"
+         d="m 13.420924,279.8743 c -0.111826,0 -0.223683,-0.0427 -0.308992,-0.12801 -0.170651,-0.17065 -0.170619,-0.44733 3.1e-5,-0.61795 0.631164,-0.63114 0.978757,-1.47033 0.978757,-2.36293 3.1e-5,-1.84256 -1.499035,-3.34163 -3.341593,-3.34163 -0.8925081,0 -1.7316394,0.34757 -2.3627411,0.97864 -0.1706501,0.17065 -0.4473343,0.17061 -0.6179531,-4e-5 -0.1706501,-0.17065 -0.1706501,-0.44733 3.13e-5,-0.61795 0.796148,-0.79615 1.8547045,-1.23459 2.9806629,-1.23459 1.126053,0 2.184641,0.43851 2.980852,1.23469 0.79621,0.79617 1.234685,1.85482 1.234685,2.98085 0,1.12605 -0.438506,2.1847 -1.234779,2.98091 -0.08531,0.0853 -0.197136,0.12801 -0.308961,0.12801 z"
+         id="path873"
+         style="fill:#0067dd;fill-opacity:1;stroke-width:0.0313062" />
+    </g>
+    <g
+       id="g879"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g881"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g883"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g885"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g887"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g889"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g891"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g893"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g895"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g897"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g899"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g901"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g903"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g905"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+    <g
+       id="g907"
+       style="fill:#ffffff"
+       transform="matrix(0.0313062,0,0,0.0313062,-2.3939354,272.54984)" />
+  </g>
+</svg>
